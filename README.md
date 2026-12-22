@@ -1,93 +1,29 @@
-# Benjamin Fisher Portfolio
+# Benjamin Fisher · Portfolio
 
-Production-ready personal portfolio website for Benjamin Fisher, built with React, Vite, TypeScript, and plain CSS.
+A single-page portfolio for my software engineering studies and projects. The site renders project summaries, skills and education from one typed profile. It hides optional links when their values are empty.
 
-## Tech Stack
+**React · TypeScript · Vite · CSS**
 
-- React
-- Vite
-- TypeScript
-- Plain CSS
-- npm
-- No backend, database, or paid service required
+![Portfolio landing page rendered from this repository](docs/screenshots/overview.png)
 
-## Local Development
+## Run locally
 
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
+```sh
+npm ci
 npm run dev
 ```
 
-Build for production:
+Open the address Vite prints. To type-check and preview the production build, run `npm run build` followed by `npm run preview`.
 
-```bash
-npm run build
-```
+## Project structure
 
-Preview the production build locally:
+| File | Purpose |
+| --- | --- |
+| [profile.ts](src/data/profile.ts) | Profile content, project summaries and optional links |
+| [App.tsx](src/App.tsx) | Page sections and interactions |
+| [styles.css](src/styles.css) | Layout, typography and responsive styles |
+| [ASSETS.md](public/ASSETS.md) | Asset notes |
 
-```bash
-npm run preview
-```
+The page uses initials when `public/profile.jpg` is absent. Vite writes the static site to `dist/`. No environment variables or backend are required.
 
-## Editing Personal Details
-
-All editable profile content and links are in:
-
-```text
-src/data/profile.ts
-```
-
-Update these placeholders before sharing the site with employers:
-
-- `email`
-- `githubUrl`
-- `linkedinUrl`
-- `resumeUrl`
-- Project links in each project's `links` array
-
-Project buttons are displayed only when real URLs are configured. Empty links are intentionally hidden to avoid fake or broken calls to action.
-
-## Profile Photo
-
-Save the correct portrait as:
-
-```text
-public/profile.jpg
-```
-
-Do not use a stock image or generated portrait. If `public/profile.jpg` is missing, the site displays a clean `BF` initials placeholder.
-
-## Vercel Deployment
-
-1. Push this repository to GitHub.
-2. In Vercel, choose **Add New Project** and import the GitHub repository.
-3. Use the default Vite settings:
-   - Build command: `npm run build`
-   - Output directory: `dist`
-   - Install command: `npm install`
-4. Deploy.
-
-No environment variables are required.
-
-## Project Structure
-
-```text
-public/
-  404.html
-  ASSETS.md
-  favicon.svg
-  og-image.svg
-src/
-  data/profile.ts
-  App.tsx
-  main.tsx
-  styles.css
-```
+[View my current projects on GitHub](https://github.com/Benjamin-1Fisher)
